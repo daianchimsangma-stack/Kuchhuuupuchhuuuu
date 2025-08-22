@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For You 💌</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: linear-gradient(to bottom right, #fdfbfb, #ebedee);
+      font-family: 'Poppins', sans-serif;
+    }
+    .envelope {
+      position: relative;
+      width: 320px;
+      height: 220px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 6px 25px rgba(0,0,0,0.1);
+      text-align: center;
+      cursor: pointer;
+      overflow: hidden;
+    }
+    .flap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 50%;
+      background: #c8defe;
+      border-top-left-radius: 12px;
+      border-top-right-radius: 12px;
+    }
+    .heart {
+      position: absolute;
+      bottom: 15px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #ff4d88;
+      color: white;
+      border-radius: 50%;
+      width: 45px;
+      height: 45px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    }
+    .kitty {
+      position: absolute;
+      top: -60px;
+      right: -20px;
+      width: 120px;
+    }
+    .message {
+      display: none;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-sizing: border-box;
+      font-size: 16px;
+      overflow-y: auto;
+    }
+    .open-btn {
+      margin-top: 240px;
+      font-size: 18px;
+      color: #3366ff;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div>
+    <div class="envelope" onclick="openLetter()">
+      <div class="flap"></div>
+      <img class="kitty" src="https://i.ibb.co/fnR2xHQ/hellokitty.png" alt="Hello Kitty">
+      <div class="heart">❤</div>
+      <div class="message">
+        <h2>HAPPY 7th MONTH ANNIVERSARY!!! MY LOVE 💖</h2>
+        <p>
+          This is a little surprise letter just for you 💌<br><br>
+          I may not always say it,but you really mean so much to me and today on our 7th month anniversary we may not be together and that's kinda sad but let's fight for our love till our monthsary turns into aniversary<br>
+          Thank you for being my favorite person, my happiness, and my forever 💕<br><br>
+          
+          Your sincerely
+          Madam ji<br>
+          💗
+        </p>
+      </div>
+    </div>
+    <div class="open-btn">Click to open</div>
+  </div>
+
+  <script>
+    function openLetter() {
+      document.querySelector('.message').style.display = 'block';
+      document.querySelector('.heart').style.display = 'none';
+      document.querySelector('.open-btn').style.display = 'none';
+    }
+  </script>
+</body>
+</html>
